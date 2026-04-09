@@ -6,7 +6,7 @@ A modern, responsive To-Do List web application built using **HTML, CSS, and Jav
 
 ## 🔗 Live Demo
 
-👉 https://your-vercel-link.vercel.app
+👉 https://to-do-app-jade-xi.vercel.app/
 
 ---
 
@@ -28,12 +28,6 @@ A modern, responsive To-Do List web application built using **HTML, CSS, and Jav
 * **Frontend:** HTML, CSS, JavaScript
 * **Storage:** Browser LocalStorage
 * **Deployment:** Vercel
-
----
-
-## 📸 Screenshots
-
-*Add screenshots of your project here*
 
 ---
 
